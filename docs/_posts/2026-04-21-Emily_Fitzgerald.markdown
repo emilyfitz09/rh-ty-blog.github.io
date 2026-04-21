@@ -8,7 +8,7 @@ What i learnt today?
     More about RedHat as a company
        
   
-
+Day 2: On the second day we started with a stand up and what it is. We then did Git and Github for an hour which was intresting. After we got a short break and then worked on python.
         
 
 
